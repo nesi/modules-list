@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <rss xmlns:ns0="http://www.w3.org/2005/Atom" version="2.0">
-  <channel lastBuildDate="Mon, 23 Nov 2026 09:20:46 +1300">
+  <channel lastBuildDate="Mon, 30 Nov 2026 14:20:37 +1300">
     <title>Software Updates</title>
     <link>http://docs.nesi.org.nz</link>
     <description>Automated Software Updates Feed</description>
@@ -9,112 +9,6 @@
     <language>en</language>
     <lastBuildDate>Wed, 16 Oct 2024 02:51:48 +0000</lastBuildDate>
     <ns0:link href="http://docs.nesi.org.nz/software_updates.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>Voro++ has been added.</title>
-      <category domain="type">softwareAdded</category>
-      <category domain="software">Voro++</category>
-      <pubDate>Tue, 25 Nov 2025 10:09:39 +1300</pubDate>
-      <description>Voro++ is a software library for carrying out three-dimensional computations of the Voronoi
-tessellation. A distinguishing feature of the Voro++ library is that it carries out cell-based calculations,
-computing the Voronoi cell for each particle individually. It is particularly well-suited for applications that
-rely on cell-based statistics, where features of Voronoi cells (eg. volume, centroid, number of faces) can be used
-to analyze a system of particles.
-http://math.lbl.gov/voro++/
-This new module can be loaded with &lt;pre&gt;&lt;code&gt;module load Voro++/0.4.6-GCC-12.3.0&lt;/code&gt;&lt;/pre&gt;</description>
-      <guid>A4738</guid>
-    </item>
-    <item>
-      <title>MDI has been added.</title>
-      <category domain="type">softwareAdded</category>
-      <category domain="software">MDI</category>
-      <pubDate>Tue, 25 Nov 2025 10:13:04 +1300</pubDate>
-      <description>The MolSSI Driver Interface (MDI) project provides a
-standardized API for fast, on-the-fly communication between computational
-chemistry codes. This greatly simplifies the process of implementing
-methods that require the cooperation of multiple software packages and
-enables developers to write a single implementation that works across
-many different codes. The API is sufficiently general to support a wide
-variety of techniques, including QM/MM, ab initio MD, machine learning,
-advanced sampling, and path integral MD, while also being straightforwardly
-extensible. Communication between codes is handled by the MDI Library, which
-enables tight coupling between codes using either the MPI or TCP/IP methods.
-https://github.com/MolSSI-MDI/MDI_Library
-This new module can be loaded with &lt;pre&gt;&lt;code&gt;module load MDI/1.4.26-foss-2023a-Python-3.11.6&lt;/code&gt;&lt;/pre&gt;</description>
-      <guid>A4739</guid>
-    </item>
-    <item>
-      <title>LAMMPS/22Jul2025-foss-2023a-kokkos added.</title>
-      <category domain="type">versionAdded</category>
-      <category domain="software">LAMMPS</category>
-      <pubDate>Tue, 25 Nov 2025 10:45:29 +1300</pubDate>
-      <description>LAMMPS has been updated with a new version, 22Jul2025-foss-2023a-kokkos. &lt;pre&gt;&lt;code&gt;module load LAMMPS/22Jul2025-foss-2023a-kokkos&lt;/code&gt;&lt;/pre&gt;</description>
-      <guid>A4740</guid>
-    </item>
-    <item>
-      <title>Globus-CLI has been added.</title>
-      <category domain="type">softwareAdded</category>
-      <category domain="software">Globus-CLI</category>
-      <pubDate>Tue, 25 Nov 2025 14:41:40 +1300</pubDate>
-      <description>A Command Line Wrapper over the Globus SDK for Python, which provides an interface to Globus services
- from the shell, and is suited to both interactive and simple scripting use cases.
-https://docs.globus.org/cli/
-This new module can be loaded with &lt;pre&gt;&lt;code&gt;module load Globus-CLI/3.16.0-foss-2023a&lt;/code&gt;&lt;/pre&gt;</description>
-      <guid>A4741</guid>
-    </item>
-    <item>
-      <title>libdeepmd has been added.</title>
-      <category domain="type">softwareAdded</category>
-      <category domain="software">libdeepmd</category>
-      <pubDate>Tue, 25 Nov 2025 18:54:03 +1300</pubDate>
-      <description>Deep learning-based models of interatomic potential energy and force field
-https://docs.deepmodeling.com/projects/deepmd
-This new module can be loaded with &lt;pre&gt;&lt;code&gt;module load libdeepmd/3.1.1&lt;/code&gt;&lt;/pre&gt;</description>
-      <guid>A4742</guid>
-    </item>
-    <item>
-      <title>DeePMD-plugin has been added.</title>
-      <category domain="type">softwareAdded</category>
-      <category domain="software">DeePMD-plugin</category>
-      <pubDate>Tue, 25 Nov 2025 18:54:03 +1300</pubDate>
-      <description>Deep learning-based models of interatomic potential energy and force field, as a LAMMPS plugin.
-https://docs.deepmodeling.com/projects/deepmd
-This new module can be loaded with &lt;pre&gt;&lt;code&gt;module load DeePMD-plugin/3.1.1-foss-2023a-LAMMPS-22Jul2025-CUDA-12.2.2&lt;/code&gt;&lt;/pre&gt;</description>
-      <guid>A4743</guid>
-    </item>
-    <item>
-      <title>ncview/2.1.11-gompi-2023a added.</title>
-      <category domain="type">versionAdded</category>
-      <category domain="software">ncview</category>
-      <pubDate>Thu, 27 Nov 2025 10:02:12 +1300</pubDate>
-      <description>ncview has been updated with a new version, 2.1.11-gompi-2023a. &lt;pre&gt;&lt;code&gt;module load ncview/2.1.11-gompi-2023a&lt;/code&gt;&lt;/pre&gt;</description>
-      <guid>A4744</guid>
-    </item>
-    <item>
-      <title>Default version of ncview has changed</title>
-      <category domain="type">defaultChanged</category>
-      <category domain="software">ncview</category>
-      <pubDate>Thu, 27 Nov 2025 10:02:12 +1300</pubDate>
-      <description>The default version of ncview has changed from 2.1.7-gimpi-2020a to 2.1.11-gompi-2023a, this is the version that will be loaded when you run &lt;code&gt;module load ncview&lt;/code&gt;.
-If you wish to continue using 2.1.7-gimpi-2020a in any of your scripts, make sure to change them to &lt;code&gt;module load ncview/2.1.7-gimpi-2020a&lt;/code&gt;</description>
-      <guid>A4745</guid>
-    </item>
-    <item>
-      <title>CDO/2.5.3-gompi-2023a added.</title>
-      <category domain="type">versionAdded</category>
-      <category domain="software">CDO</category>
-      <pubDate>Fri, 28 Nov 2025 09:46:59 +1300</pubDate>
-      <description>CDO has been updated with a new version, 2.5.3-gompi-2023a. &lt;pre&gt;&lt;code&gt;module load CDO/2.5.3-gompi-2023a&lt;/code&gt;&lt;/pre&gt;</description>
-      <guid>A4747</guid>
-    </item>
-    <item>
-      <title>Default version of CDO has changed</title>
-      <category domain="type">defaultChanged</category>
-      <category domain="software">CDO</category>
-      <pubDate>Fri, 28 Nov 2025 09:46:59 +1300</pubDate>
-      <description>The default version of CDO has changed from 2.1.1-gimpi-2022a to 2.5.3-gompi-2023a, this is the version that will be loaded when you run &lt;code&gt;module load CDO&lt;/code&gt;.
-If you wish to continue using 2.1.1-gimpi-2022a in any of your scripts, make sure to change them to &lt;code&gt;module load CDO/2.1.1-gimpi-2022a&lt;/code&gt;</description>
-      <guid>A4748</guid>
-    </item>
     <item>
       <title>Amber has been added.</title>
       <category domain="type">softwareAdded</category>
@@ -7706,6 +7600,14 @@ perform genome-wide selection scans, estimate admixture proportions and more.
 https://github.com/Rosemeis/pcangsd
 This new module can be loaded with &lt;pre&gt;&lt;code&gt;module load PCAngsd/1.37.0-foss-2026-Python-3.14.4&lt;/code&gt;&lt;/pre&gt;</description>
       <guid>A876</guid>
+    </item>
+    <item>
+      <title>Deprecating version 6.14.2 of ABAQUS.</title>
+      <category domain="type">deprecation</category>
+      <category domain="software">ABAQUS</category>
+      <pubDate>Mon, 30 Nov 2026 14:20:37 +1300</pubDate>
+      <description>ABAQUS/6.14.2 is deprecated and will be removed. Please change your scripts to use ABAQUS/2024 for longer term support.</description>
+      <guid>A877</guid>
     </item>
   </channel>
 </rss>
