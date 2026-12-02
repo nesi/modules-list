@@ -12147,6 +12147,26 @@
         "force_hide": false,
         "force_show": false
     },
+    "MetaHipMer2": {
+        "description": "Assessing the quality of metagenome-derived genome bins using machine learning",
+        "domains": [],
+        "extensions": [],
+        "licence_type": "",
+        "homepage": "https://bitbucket.org/berkeleylab/mhm2/src/master/",
+        "support": "",
+        "versions": [
+            "2.2.2.0-foss-2026"
+        ],
+        "admin_list": [],
+        "network_licences": [],
+        "default": "2.2.2.0-foss-2026",
+        "default_type": "latest",
+        "last_updated": 1796248259,
+        "modulefile_text": "",
+        "module_path": "/opt/nesi/zen3/modules/all/MetaHipMer2/2.2.2.0-foss-2026.lua",
+        "force_hide": false,
+        "force_show": false
+    },
     "MetalWalls": {
         "description": "MetalWalls (MW) is a molecular dynamics code dedicated to the modelling of electrochemical systems.\nIts main originality is the inclusion of a series of methods allowing to apply a constant potential within the\nelectrode materials.",
         "domains": [],
