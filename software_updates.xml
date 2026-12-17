@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <rss xmlns:ns0="http://www.w3.org/2005/Atom" version="2.0">
-  <channel lastBuildDate="Fri, 18 Dec 2026 09:21:01 +1300">
+  <channel lastBuildDate="Fri, 18 Dec 2026 10:20:57 +1300">
     <title>Software Updates</title>
     <link>http://docs.nesi.org.nz</link>
     <description>Automated Software Updates Feed</description>
@@ -7803,6 +7803,33 @@ If you wish to continue using 4.0.3-gimpi-2022a in any of your scripts, make sur
       <description>The default version of SCOTCH has changed from 7.0.11-gimpi-2022a to 7.0.18-gompi-2026, this is the version that will be loaded when you run &lt;code&gt;module load SCOTCH&lt;/code&gt;.
 If you wish to continue using 7.0.11-gimpi-2022a in any of your scripts, make sure to change them to &lt;code&gt;module load SCOTCH/7.0.11-gimpi-2022a&lt;/code&gt;</description>
       <guid>A889</guid>
+    </item>
+    <item>
+      <title>petsc4py has been added.</title>
+      <category domain="type">softwareAdded</category>
+      <category domain="software">petsc4py</category>
+      <pubDate>Fri, 18 Dec 2026 10:20:57 +1300</pubDate>
+      <description>petsc4py provides Python bindings for PETSc, the Portable, Extensible Toolkit for Scientific Computation.
+https://petsc.org/release/petsc4py
+This new module can be loaded with &lt;pre&gt;&lt;code&gt;module load petsc4py/3.26.2-foss-2026-Python-3.14.4&lt;/code&gt;&lt;/pre&gt;</description>
+      <guid>A890</guid>
+    </item>
+    <item>
+      <title>PETSc/3.26.2-foss-2026 added.</title>
+      <category domain="type">versionAdded</category>
+      <category domain="software">PETSc</category>
+      <pubDate>Fri, 18 Dec 2026 10:20:57 +1300</pubDate>
+      <description>PETSc has been updated with a new version, 3.26.2-foss-2026. &lt;pre&gt;&lt;code&gt;module load PETSc/3.26.2-foss-2026&lt;/code&gt;&lt;/pre&gt;</description>
+      <guid>A891</guid>
+    </item>
+    <item>
+      <title>Default version of PETSc has changed</title>
+      <category domain="type">defaultChanged</category>
+      <category domain="software">PETSc</category>
+      <pubDate>Fri, 18 Dec 2026 10:20:57 +1300</pubDate>
+      <description>The default version of PETSc has changed from 3.19-iofbf-2023a to 3.26.2-foss-2026, this is the version that will be loaded when you run &lt;code&gt;module load PETSc&lt;/code&gt;.
+If you wish to continue using 3.19-iofbf-2023a in any of your scripts, make sure to change them to &lt;code&gt;module load PETSc/3.19-iofbf-2023a&lt;/code&gt;</description>
+      <guid>A892</guid>
     </item>
   </channel>
 </rss>
