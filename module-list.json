@@ -3545,6 +3545,26 @@
         "force_hide": false,
         "force_show": false
     },
+    "code_aster": {
+        "description": "code_aster is a finite element solver for structural and thermomechanical analysis\n (EDF R&D). This build includes MFront (TFEL) and MGIS for material behaviours. Run studies with run_aster.",
+        "domains": [],
+        "extensions": [],
+        "licence_type": "",
+        "homepage": "https://www.code-aster.org",
+        "support": "",
+        "versions": [
+            "17.5.14-foss-2026"
+        ],
+        "admin_list": [],
+        "network_licences": [],
+        "default": "17.5.14-foss-2026",
+        "default_type": "latest",
+        "last_updated": 1797545193,
+        "modulefile_text": "",
+        "module_path": "/opt/nesi/zen3/modules/all/code_aster/17.5.14-foss-2026.lua",
+        "force_hide": false,
+        "force_show": false
+    },
     "compleasm": {
         "description": "compleasm: A tool for assessing genome assembly completeness using BUSCO-style\nlineage markers. Compleasm is a fast tool that integrates miniprot and HMMER for\ncomprehensive completeness assessment of genome assemblies.\nInstalled via conda (conda-forge + bioconda) following the upstream conda installation guide.",
         "domains": [
