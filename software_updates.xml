@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <rss xmlns:ns0="http://www.w3.org/2005/Atom" version="2.0">
-  <channel lastBuildDate="Fri, 18 Dec 2026 10:20:57 +1300">
+  <channel lastBuildDate="Fri, 18 Dec 2026 11:20:46 +1300">
     <title>Software Updates</title>
     <link>http://docs.nesi.org.nz</link>
     <description>Automated Software Updates Feed</description>
@@ -7830,6 +7830,17 @@ This new module can be loaded with &lt;pre&gt;&lt;code&gt;module load petsc4py/3
       <description>The default version of PETSc has changed from 3.19-iofbf-2023a to 3.26.2-foss-2026, this is the version that will be loaded when you run &lt;code&gt;module load PETSc&lt;/code&gt;.
 If you wish to continue using 3.19-iofbf-2023a in any of your scripts, make sure to change them to &lt;code&gt;module load PETSc/3.19-iofbf-2023a&lt;/code&gt;</description>
       <guid>A892</guid>
+    </item>
+    <item>
+      <title>code_aster has been added.</title>
+      <category domain="type">softwareAdded</category>
+      <category domain="software">code_aster</category>
+      <pubDate>Fri, 18 Dec 2026 11:20:46 +1300</pubDate>
+      <description>code_aster is a finite element solver for structural and thermomechanical analysis
+ (EDF R&amp;D). This build includes MFront (TFEL) and MGIS for material behaviours. Run studies with run_aster.
+https://www.code-aster.org
+This new module can be loaded with &lt;pre&gt;&lt;code&gt;module load code_aster/17.5.14-foss-2026&lt;/code&gt;&lt;/pre&gt;</description>
+      <guid>A893</guid>
     </item>
   </channel>
 </rss>
