@@ -3565,6 +3565,26 @@
         "force_hide": false,
         "force_show": false
     },
+    "code_saturne": {
+        "description": "code_saturne is EDF's general-purpose computational fluid dynamics (CFD) software for\n incompressible and expandable flows, with or without heat transfer and turbulence. Built with MPI, OpenMP,\n MED, PT-Scotch, ParMETIS and PETSc; no GUI. Run cases with the code_saturne command.",
+        "domains": [],
+        "extensions": [],
+        "licence_type": "",
+        "homepage": "https://www.code-saturne.org",
+        "support": "",
+        "versions": [
+            "9.2.0-foss-2026"
+        ],
+        "admin_list": [],
+        "network_licences": [],
+        "default": "9.2.0-foss-2026",
+        "default_type": "latest",
+        "last_updated": 1797557702,
+        "modulefile_text": "",
+        "module_path": "/opt/nesi/zen3/modules/all/code_saturne/9.2.0-foss-2026.lua",
+        "force_hide": false,
+        "force_show": false
+    },
     "compleasm": {
         "description": "compleasm: A tool for assessing genome assembly completeness using BUSCO-style\nlineage markers. Compleasm is a fast tool that integrates miniprot and HMMER for\ncomprehensive completeness assessment of genome assemblies.\nInstalled via conda (conda-forge + bioconda) following the upstream conda installation guide.",
         "domains": [
