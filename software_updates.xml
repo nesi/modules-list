@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <rss xmlns:ns0="http://www.w3.org/2005/Atom" version="2.0">
-  <channel lastBuildDate="Wed, 30 Dec 2026 09:21:01 +1300">
+  <channel lastBuildDate="Thu, 31 Dec 2026 09:20:54 +1300">
     <title>Software Updates</title>
     <link>http://docs.nesi.org.nz</link>
     <description>Automated Software Updates Feed</description>
@@ -7915,6 +7915,29 @@ If you wish to continue using 1.2.41-GCC-12.3.0 in any of your scripts, make sur
       <description>The default version of TensorFlow has changed from 2.13.0-gimkl-2022a-Python-3.11.3 to 2.22.0-foss-2026-Python-3.14.4, this is the version that will be loaded when you run &lt;code&gt;module load TensorFlow&lt;/code&gt;.
 If you wish to continue using 2.13.0-gimkl-2022a-Python-3.11.3 in any of your scripts, make sure to change them to &lt;code&gt;module load TensorFlow/2.13.0-gimkl-2022a-Python-3.11.3&lt;/code&gt;</description>
       <guid>A901</guid>
+    </item>
+    <item>
+      <title>geNomad has been added.</title>
+      <category domain="type">softwareAdded</category>
+      <category domain="software">geNomad</category>
+      <pubDate>Thu, 31 Dec 2026 09:20:54 +1300</pubDate>
+      <description>geNomad identifies plasmids and viruses in nucleotide sequences from isolates, metagenomes
+and metatranscriptomes. It combines an alignment-free neural network with a gene-based classifier
+(MMseqs2 marker searches), finds integrated proviruses, assigns virus taxonomy and annotates genes.
+The geNomad database is not part of this module. Download it once with
+  genomad download-database &lt;directory&gt;
+and pass that directory to geNomad's commands.
+https://portal.nersc.gov/genomad/
+This new module can be loaded with &lt;pre&gt;&lt;code&gt;module load geNomad/1.13.0-foss-2026-Python-3.14.4&lt;/code&gt;&lt;/pre&gt;</description>
+      <guid>A902</guid>
+    </item>
+    <item>
+      <title>TensorFlow/2.22.0-foss-2026-Python-3.14.4-CUDA-13.2.1 added.</title>
+      <category domain="type">versionAdded</category>
+      <category domain="software">TensorFlow</category>
+      <pubDate>Thu, 31 Dec 2026 09:20:54 +1300</pubDate>
+      <description>TensorFlow has been updated with a new version, 2.22.0-foss-2026-Python-3.14.4-CUDA-13.2.1. &lt;pre&gt;&lt;code&gt;module load TensorFlow/2.22.0-foss-2026-Python-3.14.4-CUDA-13.2.1&lt;/code&gt;&lt;/pre&gt;</description>
+      <guid>A903</guid>
     </item>
   </channel>
 </rss>
